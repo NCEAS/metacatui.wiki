@@ -9,3 +9,8 @@
 ## Project pages
 - A project editor where scientists can create and edit project information to display as a project profile page (like SASAP and DBO).
     - Would include the ability to upload images, write content about the project, include PI and contact information, and select datasets that are part of the project.
+
+## Other Profile pages
+- Award profile pages that are similar to user and project profiles, but are for research awards.
+- Funder profile pages that are similar to user and project profiles, but are for funder organizations.
+
